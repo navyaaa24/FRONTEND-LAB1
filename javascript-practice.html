@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Practice</title>
+</head>
+<body>
+
+    <h1>My JavaScript Practice</h1>
+
+    
+    <script>
+    let myPromise = new Promise((resolve, reject) => {
+        let success = true;
+
+        if (success) {
+            resolve("Operation successful!");
+        } else {
+            reject("Operation failed!");
+        }
+    });
+
+    myPromise
+        .then((result) => {
+            console.log(result);
+        })
+        .catch((error) => {
+            console.log(error);
+        });
+</script>
+</body>
+</html>
